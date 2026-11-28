@@ -2307,5 +2307,20 @@
       "out/tech/2026-11-28/06.jpg",
       "out/tech/2026-11-28/07.jpg"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "slot": 1,
+    "type": "devquote",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "dq-cargill"
+    ],
+    "images": [
+      "out/tech/2026-11-29/01.jpg",
+      "out/tech/2026-11-29/02.jpg",
+      "out/tech/2026-11-29/03.jpg"
+    ]
   }
 ]
