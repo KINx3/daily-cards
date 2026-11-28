@@ -1,0 +1,69 @@
+{
+  "topic": "ani",
+  "plan": {
+    "dateISO": "2026-11-29",
+    "dateLabel": "2026.11.29",
+    "weekday": 0,
+    "type": "schedule",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] schedule 2026-11-29",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "NEXT WEEK",
+        "heading": "다음 주\n방영 일정",
+        "subheading": "인기작 기준",
+        "body": "다음 주 방영작을\n요일별로 정리했습니다."
+      },
+      {
+        "kind": "schedule",
+        "heading": "월요일",
+        "subheading": "11. 30.",
+        "body": "I'm Dating a Dark Summon 9화\nHello, I am a Witch and  9화\nSo What's Wrong with Get 9화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "화요일",
+        "subheading": "12. 1.",
+        "body": "Nia Liston: The Merciles 9화\nThe Cold Sato-san is Onl 9화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "수요일",
+        "subheading": "12. 2.",
+        "body": "The Laid-Off Cheat-Grant 9화\nThe Detective Is Already 9화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "목요일",
+        "subheading": "12. 3.",
+        "body": "Reincarnated as a Sword  10화\nA Returner's Magic Shoul 9화\nThe Ramparts of Ice Seas 10화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "금요일",
+        "subheading": "12. 4.",
+        "body": "The Exiled Heavy Knight  23화\nThe Iceblade Sorcerer Sh 9화"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n애니 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] schedule 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "애니",
+      "애니추천",
+      "카드뉴스",
+      "애니메이션",
+      "애니뉴스",
+      "오늘의애니",
+      "만화",
+      "otaku"
+    ]
+  }
+}
