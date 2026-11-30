@@ -2355,5 +2355,28 @@
       "out/tech/2026-11-30/06.jpg",
       "out/tech/2026-11-30/07.jpg"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "slot": 1,
+    "type": "repos",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "gh:trustno1-coder/VIctory-NVIDIA",
+      "gh:XinaTian/MROffice",
+      "gh:EL4CTEO/fast-anything",
+      "gh:pithings/unkernel",
+      "gh:AFK-surf/xnulinux"
+    ],
+    "images": [
+      "out/tech/2026-12-01/01.jpg",
+      "out/tech/2026-12-01/02.jpg",
+      "out/tech/2026-12-01/03.jpg",
+      "out/tech/2026-12-01/04.jpg",
+      "out/tech/2026-12-01/05.jpg",
+      "out/tech/2026-12-01/06.jpg",
+      "out/tech/2026-12-01/07.jpg"
+    ]
   }
 ]

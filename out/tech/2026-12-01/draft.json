@@ -1,0 +1,74 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2026-12-01",
+    "dateLabel": "2026.12.01",
+    "weekday": 2,
+    "type": "repos",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] repos 2026-12-01",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "GITHUB",
+        "heading": "이번 주\n주목할 리포",
+        "subheading": "스타 급상승 기준",
+        "body": "스타가 몰리는 새 리포들을\n한 장씩 살펴봅니다."
+      },
+      {
+        "kind": "item",
+        "heading": "VIctory-NVIDIA",
+        "subheading": "trustno1-coder/VIctory-NVIDIA",
+        "meta": "Rust · ★ 10,826",
+        "body": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame gene"
+      },
+      {
+        "kind": "item",
+        "heading": "MROffice",
+        "subheading": "XinaTian/MROffice",
+        "meta": "TypeScript · ★ 6,094",
+        "body": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the br"
+      },
+      {
+        "kind": "item",
+        "heading": "fast-anything",
+        "subheading": "EL4CTEO/fast-anything",
+        "meta": "Rust · ★ 5,104",
+        "body": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Pyt"
+      },
+      {
+        "kind": "item",
+        "heading": "unkernel",
+        "subheading": "pithings/unkernel",
+        "meta": "TypeScript · ★ 4,859",
+        "body": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second."
+      },
+      {
+        "kind": "item",
+        "heading": "xnulinux",
+        "subheading": "AFK-surf/xnulinux",
+        "meta": "C · ★ 4,857",
+        "body": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] repos 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}
