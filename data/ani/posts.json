@@ -2213,5 +2213,22 @@
       "out/ani/2026-12-02/06.jpg",
       "out/ani/2026-12-02/07.jpg"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "slot": 1,
+    "type": "quote",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "q-wolfchildren",
+      "m12355"
+    ],
+    "images": [
+      "out/ani/2026-12-03/01.jpg",
+      "out/ani/2026-12-03/02.jpg",
+      "out/ani/2026-12-03/03.jpg",
+      "out/ani/2026-12-03/04.jpg"
+    ]
   }
 ]
