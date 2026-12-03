@@ -1912,5 +1912,20 @@
       "out/growth/2026-12-02/02.jpg",
       "out/growth/2026-12-02/03.jpg"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "slot": 1,
+    "type": "mindset",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "m-loss-aversion"
+    ],
+    "images": [
+      "out/growth/2026-12-03/01.jpg",
+      "out/growth/2026-12-03/02.jpg",
+      "out/growth/2026-12-03/03.jpg"
+    ]
   }
 ]

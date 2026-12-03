@@ -1,0 +1,45 @@
+{
+  "topic": "growth",
+  "plan": {
+    "dateISO": "2026-12-03",
+    "dateLabel": "2026.12.03",
+    "weekday": 4,
+    "type": "mindset",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] mindset 2026-12-03",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "MINDSET",
+        "heading": "손실 회피",
+        "subheading": "생각의 도구",
+        "body": "같은 크기라도 손실의 고통이 이득의 기쁨보다 2배 크다. 이 편향을 알면 '잃을까 봐' 내리는 결정을 걸러낼 수 있다."
+      },
+      {
+        "kind": "news",
+        "badge": "WHAT",
+        "heading": "손실 회피",
+        "body": "같은 크기라도 손실의 고통이 이득의 기쁨보다 2배 크다. 이 편향을 알면 '잃을까 봐' 내리는 결정을 걸러낼 수 있다."
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n성장 카드 한 장",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] mindset 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "자기계발",
+      "동기부여",
+      "성장",
+      "습관",
+      "독서",
+      "책추천",
+      "마인드셋",
+      "갓생"
+    ]
+  }
+}
