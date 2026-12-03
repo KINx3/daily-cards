@@ -1,0 +1,45 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2026-12-03",
+    "dateLabel": "2026.12.03",
+    "weekday": 4,
+    "type": "concept",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] concept 2026-12-03",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "CONCEPT",
+        "heading": "메시지 큐",
+        "subheading": "한 장 정리",
+        "body": "개념의 핵심만\n빠르게 정리했습니다."
+      },
+      {
+        "kind": "news",
+        "badge": "WHAT",
+        "heading": "메시지 큐",
+        "body": "서비스 사이에 작업을 줄 세우는 우체통. 트래픽 폭주 완충, 실패 재시도, 서비스 간 결합도 낮추기에 쓴다. Kafka, RabbitMQ, SQS."
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] concept 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}

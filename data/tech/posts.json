@@ -2410,5 +2410,20 @@
       "out/tech/2026-12-02/06.jpg",
       "out/tech/2026-12-02/07.jpg"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "slot": 1,
+    "type": "concept",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "c-mq"
+    ],
+    "images": [
+      "out/tech/2026-12-03/01.jpg",
+      "out/tech/2026-12-03/02.jpg",
+      "out/tech/2026-12-03/03.jpg"
+    ]
   }
 ]
