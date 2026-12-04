@@ -2425,5 +2425,28 @@
       "out/tech/2026-12-03/02.jpg",
       "out/tech/2026-12-03/03.jpg"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "slot": 1,
+    "type": "repos",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "gh:wrong-nebula/forma",
+      "gh:nvdriver/nvdriver",
+      "gh:alesha-pro/llm.asm",
+      "gh:nexu-io/opengame",
+      "gh:Reukix/Reloc"
+    ],
+    "images": [
+      "out/tech/2026-12-05/01.jpg",
+      "out/tech/2026-12-05/02.jpg",
+      "out/tech/2026-12-05/03.jpg",
+      "out/tech/2026-12-05/04.jpg",
+      "out/tech/2026-12-05/05.jpg",
+      "out/tech/2026-12-05/06.jpg",
+      "out/tech/2026-12-05/07.jpg"
+    ]
   }
 ]

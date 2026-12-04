@@ -1,0 +1,74 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2026-12-05",
+    "dateLabel": "2026.12.05",
+    "weekday": 6,
+    "type": "repos",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] repos 2026-12-05",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "GITHUB",
+        "heading": "이번 주\n주목할 리포",
+        "subheading": "스타 급상승 기준",
+        "body": "스타가 몰리는 새 리포들을\n한 장씩 살펴봅니다."
+      },
+      {
+        "kind": "item",
+        "heading": "forma",
+        "subheading": "wrong-nebula/forma",
+        "meta": "Rust · ★ 7,291",
+        "body": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+      },
+      {
+        "kind": "item",
+        "heading": "nvdriver",
+        "subheading": "nvdriver/nvdriver",
+        "meta": "Rust · ★ 6,591",
+        "body": "최근 스타 급상승 리포지토리"
+      },
+      {
+        "kind": "item",
+        "heading": "llm.asm",
+        "subheading": "alesha-pro/llm.asm",
+        "meta": "Assembly · ★ 5,760",
+        "body": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM"
+      },
+      {
+        "kind": "item",
+        "heading": "opengame",
+        "subheading": "nexu-io/opengame",
+        "meta": "TypeScript · ★ 5,430",
+        "body": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games t"
+      },
+      {
+        "kind": "item",
+        "heading": "Reloc",
+        "subheading": "Reukix/Reloc",
+        "meta": "Swift · ★ 4,835",
+        "body": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] repos 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}
