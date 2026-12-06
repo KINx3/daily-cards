@@ -1960,5 +1960,20 @@
       "out/growth/2026-12-06/02.jpg",
       "out/growth/2026-12-06/03.jpg"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "slot": 1,
+    "type": "quote",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "gq-nietzsche"
+    ],
+    "images": [
+      "out/growth/2026-12-07/01.jpg",
+      "out/growth/2026-12-07/02.jpg",
+      "out/growth/2026-12-07/03.jpg"
+    ]
   }
 ]
