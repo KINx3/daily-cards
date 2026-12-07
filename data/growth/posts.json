@@ -1975,5 +1975,23 @@
       "out/growth/2026-12-07/02.jpg",
       "out/growth/2026-12-07/03.jpg"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "slot": 1,
+    "type": "book",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "b-artist-way"
+    ],
+    "images": [
+      "out/growth/2026-12-08/01.jpg",
+      "out/growth/2026-12-08/02.jpg",
+      "out/growth/2026-12-08/03.jpg",
+      "out/growth/2026-12-08/04.jpg",
+      "out/growth/2026-12-08/05.jpg",
+      "out/growth/2026-12-08/06.jpg"
+    ]
   }
 ]
