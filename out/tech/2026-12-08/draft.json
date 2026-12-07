@@ -1,0 +1,74 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2026-12-08",
+    "dateLabel": "2026.12.08",
+    "weekday": 2,
+    "type": "repos",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] repos 2026-12-08",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "GITHUB",
+        "heading": "이번 주\n주목할 리포",
+        "subheading": "스타 급상승 기준",
+        "body": "스타가 몰리는 새 리포들을\n한 장씩 살펴봅니다."
+      },
+      {
+        "kind": "item",
+        "heading": "sculta",
+        "subheading": "wrong-nebula/sculta",
+        "meta": "Rust · ★ 12,652",
+        "body": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+      },
+      {
+        "kind": "item",
+        "heading": "larp",
+        "subheading": "larpcity/larp",
+        "meta": "HLSL · ★ 9,153",
+        "body": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+      },
+      {
+        "kind": "item",
+        "heading": "FreeHand",
+        "subheading": "microsoft/FreeHand",
+        "meta": "Python · ★ 5,808",
+        "body": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for contex"
+      },
+      {
+        "kind": "item",
+        "heading": "100x-engineer-skill",
+        "subheading": "DeadInternetStudios/100x-engineer-skill",
+        "meta": "JavaScript · ★ 5,251",
+        "body": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
+      },
+      {
+        "kind": "item",
+        "heading": "WSM",
+        "subheading": "mxhm11cr/WSM",
+        "meta": "C++ · ★ 5,039",
+        "body": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] repos 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}

@@ -2496,5 +2496,28 @@
       "out/tech/2026-12-07/06.jpg",
       "out/tech/2026-12-07/07.jpg"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "slot": 1,
+    "type": "repos",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "gh:wrong-nebula/sculta",
+      "gh:larpcity/larp",
+      "gh:microsoft/FreeHand",
+      "gh:DeadInternetStudios/100x-engineer-skill",
+      "gh:mxhm11cr/WSM"
+    ],
+    "images": [
+      "out/tech/2026-12-08/01.jpg",
+      "out/tech/2026-12-08/02.jpg",
+      "out/tech/2026-12-08/03.jpg",
+      "out/tech/2026-12-08/04.jpg",
+      "out/tech/2026-12-08/05.jpg",
+      "out/tech/2026-12-08/06.jpg",
+      "out/tech/2026-12-08/07.jpg"
+    ]
   }
 ]
