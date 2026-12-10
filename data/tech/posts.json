@@ -2552,5 +2552,20 @@
       "out/tech/2026-12-09/06.jpg",
       "out/tech/2026-12-09/07.jpg"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "slot": 1,
+    "type": "concept",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "c-sql-nosql"
+    ],
+    "images": [
+      "out/tech/2026-12-10/01.jpg",
+      "out/tech/2026-12-10/02.jpg",
+      "out/tech/2026-12-10/03.jpg"
+    ]
   }
 ]
