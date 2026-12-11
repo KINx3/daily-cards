@@ -2339,5 +2339,20 @@
       "out/ani/2026-12-10/03.jpg",
       "out/ani/2026-12-10/04.jpg"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "slot": 1,
+    "type": "seasonal",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "m195539"
+    ],
+    "images": [
+      "out/ani/2026-12-11/01.jpg",
+      "out/ani/2026-12-11/02.jpg",
+      "out/ani/2026-12-11/03.jpg"
+    ]
   }
 ]
