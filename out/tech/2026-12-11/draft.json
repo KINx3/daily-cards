@@ -1,0 +1,57 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2026-12-11",
+    "dateLabel": "2026.12.11",
+    "weekday": 5,
+    "type": "tools",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] tools 2026-12-11",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "TOOLS",
+        "heading": "써볼 만한\n개발 도구",
+        "subheading": "이번 주 3선",
+        "body": "이번 주 써볼 만한\n개발 도구를 골랐습니다."
+      },
+      {
+        "kind": "item",
+        "heading": "Bruno",
+        "subheading": "오픈소스 API 클라이언트",
+        "body": "Postman 대안. 컬렉션이 파일로 저장돼 git으로 버전 관리. 계정 강제·클라우드 종속 없음."
+      },
+      {
+        "kind": "item",
+        "heading": "Obsidian",
+        "subheading": "로컬 마크다운 노트",
+        "body": "내 파일로 남는 지식 관리. 백링크로 노트를 연결해 두뇌처럼 확장. 플러그인 생태계가 강력."
+      },
+      {
+        "kind": "item",
+        "heading": "ngrok",
+        "subheading": "로컬을 인터넷에 노출",
+        "body": "localhost를 공개 URL로 터널링. 웹훅 테스트·데모 공유가 명령 한 줄로."
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] tools 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}
