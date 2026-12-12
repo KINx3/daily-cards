@@ -2023,5 +2023,23 @@
       "out/growth/2026-12-10/02.jpg",
       "out/growth/2026-12-10/03.jpg"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "slot": 1,
+    "type": "book",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "b-courage"
+    ],
+    "images": [
+      "out/growth/2026-12-12/01.jpg",
+      "out/growth/2026-12-12/02.jpg",
+      "out/growth/2026-12-12/03.jpg",
+      "out/growth/2026-12-12/04.jpg",
+      "out/growth/2026-12-12/05.jpg",
+      "out/growth/2026-12-12/06.jpg"
+    ]
   }
 ]
