@@ -1,0 +1,64 @@
+{
+  "topic": "ani",
+  "plan": {
+    "dateISO": "2026-12-12",
+    "dateLabel": "2026.12.12",
+    "weekday": 6,
+    "type": "classic",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] classic 2026-12-12",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "FIXTURE",
+        "heading": "명작 추천\n카드뉴스 테스트",
+        "subheading": "2026.12.12 기준",
+        "body": "이번 카드에서 소개할\n작품들을 담았습니다.",
+        "imageKey": "m205"
+      },
+      {
+        "kind": "item",
+        "heading": "사무라이 참프루",
+        "subheading": "Samurai Champloo",
+        "meta": "TV · 26화 · Manglobe · 평점 84",
+        "body": "Action · Adventure · Comedy",
+        "imageKey": "m205"
+      },
+      {
+        "kind": "item",
+        "heading": "Re:제로부터 시작하는 이세계 생활",
+        "subheading": "Re:ZERO -Starting Life in Another World-",
+        "meta": "TV · 25화 · WHITE FOX · 평점 81",
+        "body": "Action · Adventure · Drama · Fantasy",
+        "imageKey": "m21355"
+      },
+      {
+        "kind": "item",
+        "heading": "코드기어스 반역의 를르슈",
+        "subheading": "Code Geass: Lelouch of the Rebellion",
+        "meta": "TV · 25화 · Sunrise · 평점 85",
+        "body": "Action · Drama · Mecha · Sci-Fi",
+        "imageKey": "m1575"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n애니 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] classic 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "애니",
+      "애니추천",
+      "카드뉴스",
+      "애니메이션",
+      "애니뉴스",
+      "오늘의애니",
+      "만화",
+      "otaku"
+    ]
+  }
+}

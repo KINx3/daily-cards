@@ -2354,5 +2354,24 @@
       "out/ani/2026-12-11/02.jpg",
       "out/ani/2026-12-11/03.jpg"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "slot": 1,
+    "type": "classic",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "m205",
+      "m21355",
+      "m1575"
+    ],
+    "images": [
+      "out/ani/2026-12-12/01.jpg",
+      "out/ani/2026-12-12/02.jpg",
+      "out/ani/2026-12-12/03.jpg",
+      "out/ani/2026-12-12/04.jpg",
+      "out/ani/2026-12-12/05.jpg"
+    ]
   }
 ]
