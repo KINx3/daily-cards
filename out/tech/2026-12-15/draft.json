@@ -1,0 +1,74 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2026-12-15",
+    "dateLabel": "2026.12.15",
+    "weekday": 2,
+    "type": "repos",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] repos 2026-12-15",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "GITHUB",
+        "heading": "이번 주\n주목할 리포",
+        "subheading": "스타 급상승 기준",
+        "body": "스타가 몰리는 새 리포들을\n한 장씩 살펴봅니다."
+      },
+      {
+        "kind": "item",
+        "heading": "iDroid",
+        "subheading": "tiann/iDroid",
+        "meta": "C++ · ★ 13,325",
+        "body": "Open an app. You're in iOS."
+      },
+      {
+        "kind": "item",
+        "heading": "vodka",
+        "subheading": "skuza-oss/vodka",
+        "meta": "HLSL · ★ 10,331",
+        "body": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
+      },
+      {
+        "kind": "item",
+        "heading": "rscode",
+        "subheading": "rokartur/rscode",
+        "meta": "Rust · ★ 9,291",
+        "body": "Visual Studio Code, rebuilt in Rust"
+      },
+      {
+        "kind": "item",
+        "heading": "f-ck_data_brokers",
+        "subheading": "gary23w/f-ck_data_brokers",
+        "meta": "Python · ★ 8,082",
+        "body": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+      },
+      {
+        "kind": "item",
+        "heading": "Game-Anything",
+        "subheading": "HKUDS/Game-Anything",
+        "meta": "JavaScript · ★ 7,517",
+        "body": "Game-Anything: Play Games. Learn Anything"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] repos 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}

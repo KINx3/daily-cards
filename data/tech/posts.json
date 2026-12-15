@@ -2619,5 +2619,28 @@
       "out/tech/2026-12-14/06.jpg",
       "out/tech/2026-12-14/07.jpg"
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "slot": 1,
+    "type": "repos",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "gh:tiann/iDroid",
+      "gh:skuza-oss/vodka",
+      "gh:rokartur/rscode",
+      "gh:gary23w/f-ck_data_brokers",
+      "gh:HKUDS/Game-Anything"
+    ],
+    "images": [
+      "out/tech/2026-12-15/01.jpg",
+      "out/tech/2026-12-15/02.jpg",
+      "out/tech/2026-12-15/03.jpg",
+      "out/tech/2026-12-15/04.jpg",
+      "out/tech/2026-12-15/05.jpg",
+      "out/tech/2026-12-15/06.jpg",
+      "out/tech/2026-12-15/07.jpg"
+    ]
   }
 ]
