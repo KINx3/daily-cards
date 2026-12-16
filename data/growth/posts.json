@@ -2074,5 +2074,20 @@
       "out/growth/2026-12-15/05.jpg",
       "out/growth/2026-12-15/06.jpg"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "slot": 1,
+    "type": "habit",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "h-ifthen"
+    ],
+    "images": [
+      "out/growth/2026-12-16/01.jpg",
+      "out/growth/2026-12-16/02.jpg",
+      "out/growth/2026-12-16/03.jpg"
+    ]
   }
 ]
