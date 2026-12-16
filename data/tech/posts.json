@@ -2675,5 +2675,20 @@
       "out/tech/2026-12-16/06.jpg",
       "out/tech/2026-12-16/07.jpg"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "slot": 1,
+    "type": "concept",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "c-agent"
+    ],
+    "images": [
+      "out/tech/2026-12-17/01.jpg",
+      "out/tech/2026-12-17/02.jpg",
+      "out/tech/2026-12-17/03.jpg"
+    ]
   }
 ]
