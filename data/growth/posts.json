@@ -2089,5 +2089,20 @@
       "out/growth/2026-12-16/02.jpg",
       "out/growth/2026-12-16/03.jpg"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "slot": 1,
+    "type": "mindset",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "m-firstprinciple"
+    ],
+    "images": [
+      "out/growth/2026-12-17/01.jpg",
+      "out/growth/2026-12-17/02.jpg",
+      "out/growth/2026-12-17/03.jpg"
+    ]
   }
 ]
