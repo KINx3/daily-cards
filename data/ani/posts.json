@@ -2465,5 +2465,22 @@
       "out/ani/2026-12-16/06.jpg",
       "out/ani/2026-12-16/07.jpg"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "slot": 1,
+    "type": "quote",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "q-opm-saitama",
+      "m21087"
+    ],
+    "images": [
+      "out/ani/2026-12-17/01.jpg",
+      "out/ani/2026-12-17/02.jpg",
+      "out/ani/2026-12-17/03.jpg",
+      "out/ani/2026-12-17/04.jpg"
+    ]
   }
 ]
