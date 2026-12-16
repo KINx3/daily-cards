@@ -2432,5 +2432,38 @@
       "out/ani/2026-12-15/04.jpg",
       "out/ani/2026-12-15/05.jpg"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "slot": 1,
+    "type": "news",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "https://www.animenewsnetwork.com/cms/.244789",
+      "https://www.animenewsnetwork.com/cms/.244816",
+      "https://www.animenewsnetwork.com/cms/.244815",
+      "https://www.animenewsnetwork.com/cms/.244813",
+      "https://www.animenewsnetwork.com/cms/.244807",
+      "https://www.animenewsnetwork.com/cms/.244806",
+      "https://www.animenewsnetwork.com/cms/.244802",
+      "https://www.animenewsnetwork.com/cms/.244790",
+      "https://www.animenewsnetwork.com/cms/.244778",
+      "https://www.animenewsnetwork.com/cms/.244768",
+      "https://www.animenewsnetwork.com/cms/.244774",
+      "https://www.animenewsnetwork.com/cms/.244777",
+      "https://www.animenewsnetwork.com/cms/.244740",
+      "https://www.animenewsnetwork.com/cms/.244767",
+      "https://www.animenewsnetwork.com/cms/.244772"
+    ],
+    "images": [
+      "out/ani/2026-12-16/01.jpg",
+      "out/ani/2026-12-16/02.jpg",
+      "out/ani/2026-12-16/03.jpg",
+      "out/ani/2026-12-16/04.jpg",
+      "out/ani/2026-12-16/05.jpg",
+      "out/ani/2026-12-16/06.jpg",
+      "out/ani/2026-12-16/07.jpg"
+    ]
   }
 ]

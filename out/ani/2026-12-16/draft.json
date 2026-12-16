@@ -1,0 +1,75 @@
+{
+  "topic": "ani",
+  "plan": {
+    "dateISO": "2026-12-16",
+    "dateLabel": "2026.12.16",
+    "weekday": 3,
+    "type": "news",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] news 2026-12-16",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "WEEKLY NEWS",
+        "heading": "이번 주\n애니 뉴스 다이제스트",
+        "subheading": "2026.12.16 기준",
+        "body": "이번 주 애니 소식을\n간추렸습니다.",
+        "imageKey": "newscover"
+      },
+      {
+        "kind": "news",
+        "badge": "NEWS 01",
+        "heading": "OceanVeil Streams English Dub for My Girlfrien",
+        "body": "Adam Curley, Alexandria Loverro, Sneha Kumar star in dub on December 18",
+        "meta": "Anime News Network"
+      },
+      {
+        "kind": "news",
+        "badge": "NEWS 02",
+        "heading": "Crunchyroll Announces Release Schedule for Win",
+        "body": "The Guy She Was Interested In Wasn't a Guy at All, Sekiro: No Defeat, Mashle: Magic and Muscles Season 3, more anime",
+        "meta": "Anime News Network"
+      },
+      {
+        "kind": "news",
+        "badge": "NEWS 03",
+        "heading": "GKIDS to Screen Chiikawa Anime Film in N. Amer",
+        "body": "English-subbed trailer streamed for Chiikawa the Movie: The Secret of the Mermaid Island",
+        "meta": "Anime News Network"
+      },
+      {
+        "kind": "news",
+        "badge": "NEWS 04",
+        "heading": "Final Love Live! Nijigasaki High School Idol C",
+        "body": "Screenings to show rotating 4-part opening segment, ending sequence",
+        "meta": "Anime News Network"
+      },
+      {
+        "kind": "news",
+        "badge": "NEWS 05",
+        "heading": "New Digimon TV Anime's Video Unveils  Cast, St",
+        "body": "New series stars Reiji Kawashima, Marina Inoue, more; debuts on April 4",
+        "meta": "Anime News Network"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n애니 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] news 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "애니",
+      "애니추천",
+      "카드뉴스",
+      "애니메이션",
+      "애니뉴스",
+      "오늘의애니",
+      "만화",
+      "otaku"
+    ]
+  }
+}
