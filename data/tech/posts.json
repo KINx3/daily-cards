@@ -2642,5 +2642,38 @@
       "out/tech/2026-12-15/06.jpg",
       "out/tech/2026-12-15/07.jpg"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "slot": 1,
+    "type": "ainews",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "https://techcrunch.com/?p=3198325",
+      "https://techcrunch.com/?p=3199338",
+      "https://techcrunch.com/?p=3199281",
+      "https://techcrunch.com/?p=3199070",
+      "https://techcrunch.com/?p=3199191",
+      "https://techcrunch.com/?p=3197985",
+      "https://techcrunch.com/?p=3199101",
+      "https://techcrunch.com/?p=3198785",
+      "https://techcrunch.com/?p=3198486",
+      "https://techcrunch.com/?p=3198726",
+      "https://techcrunch.com/?p=3198723",
+      "https://techcrunch.com/?p=3198487",
+      "https://techcrunch.com/?p=3198614",
+      "https://techcrunch.com/?p=3198430",
+      "https://techcrunch.com/?p=3198446"
+    ],
+    "images": [
+      "out/tech/2026-12-16/01.jpg",
+      "out/tech/2026-12-16/02.jpg",
+      "out/tech/2026-12-16/03.jpg",
+      "out/tech/2026-12-16/04.jpg",
+      "out/tech/2026-12-16/05.jpg",
+      "out/tech/2026-12-16/06.jpg",
+      "out/tech/2026-12-16/07.jpg"
+    ]
   }
 ]
