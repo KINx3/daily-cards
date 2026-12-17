@@ -1,0 +1,57 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2026-12-18",
+    "dateLabel": "2026.12.18",
+    "weekday": 5,
+    "type": "tools",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] tools 2026-12-18",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "TOOLS",
+        "heading": "써볼 만한\n개발 도구",
+        "subheading": "이번 주 3선",
+        "body": "이번 주 써볼 만한\n개발 도구를 골랐습니다."
+      },
+      {
+        "kind": "item",
+        "heading": "Sentry",
+        "subheading": "에러 트래킹",
+        "body": "프로덕션 에러를 스택트레이스·유저 컨텍스트와 함께 수집. '유저가 말해주기 전에' 버그를 아는 방법."
+      },
+      {
+        "kind": "item",
+        "heading": "Bruno",
+        "subheading": "오픈소스 API 클라이언트",
+        "body": "Postman 대안. 컬렉션이 파일로 저장돼 git으로 버전 관리. 계정 강제·클라우드 종속 없음."
+      },
+      {
+        "kind": "item",
+        "heading": "Claude Code",
+        "subheading": "터미널 AI 코딩 에이전트",
+        "body": "터미널에서 코드베이스를 읽고 고치고 테스트까지 돌리는 에이전트. 파일 편집·git·명령 실행을 직접 수행."
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] tools 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}
