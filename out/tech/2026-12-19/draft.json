@@ -1,0 +1,74 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2026-12-19",
+    "dateLabel": "2026.12.19",
+    "weekday": 6,
+    "type": "repos",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] repos 2026-12-19",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "GITHUB",
+        "heading": "이번 주\n주목할 리포",
+        "subheading": "스타 급상승 기준",
+        "body": "스타가 몰리는 새 리포들을\n한 장씩 살펴봅니다."
+      },
+      {
+        "kind": "item",
+        "heading": "freefall",
+        "subheading": "walidboulanouar/freefall",
+        "meta": "Python · ★ 29,394",
+        "body": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+      },
+      {
+        "kind": "item",
+        "heading": "tailremote",
+        "subheading": "LewisOrton/tailremote",
+        "meta": "C · ★ 10,941",
+        "body": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN."
+      },
+      {
+        "kind": "item",
+        "heading": "all-uncensored-ai",
+        "subheading": "51bodila/all-uncensored-ai",
+        "meta": "Python · ★ 7,851",
+        "body": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, "
+      },
+      {
+        "kind": "item",
+        "heading": "opensky",
+        "subheading": "saadkamal/opensky",
+        "meta": "JavaScript · ★ 5,470",
+        "body": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or"
+      },
+      {
+        "kind": "item",
+        "heading": "awesome-claude-trading",
+        "subheading": "RitOnchain/awesome-claude-trading",
+        "meta": "Python · ★ 4,713",
+        "body": "Curated list of awesome Claude trading resources."
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] repos 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}
