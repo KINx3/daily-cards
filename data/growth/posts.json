@@ -2122,5 +2122,20 @@
       "out/growth/2026-12-19/05.jpg",
       "out/growth/2026-12-19/06.jpg"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "slot": 1,
+    "type": "habit",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "h-stacking"
+    ],
+    "images": [
+      "out/growth/2026-12-20/01.jpg",
+      "out/growth/2026-12-20/02.jpg",
+      "out/growth/2026-12-20/03.jpg"
+    ]
   }
 ]
