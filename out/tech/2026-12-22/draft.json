@@ -1,0 +1,67 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2026-12-22",
+    "dateLabel": "2026.12.22",
+    "weekday": 2,
+    "type": "repos",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] repos 2026-12-22",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "GITHUB",
+        "heading": "이번 주\n주목할 리포",
+        "subheading": "스타 급상승 기준",
+        "body": "스타가 몰리는 새 리포들을\n한 장씩 살펴봅니다."
+      },
+      {
+        "kind": "item",
+        "heading": "rattle",
+        "subheading": "anthropics/rattle",
+        "meta": "Rust · ★ 28,970",
+        "body": "최근 스타 급상승 리포지토리"
+      },
+      {
+        "kind": "item",
+        "heading": "mitnc",
+        "subheading": "the-shop/mitnc",
+        "meta": "★ 19,072",
+        "body": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+      },
+      {
+        "kind": "item",
+        "heading": "NoModem",
+        "subheading": "jonathanmuller/NoModem",
+        "meta": "C · ★ 9,272",
+        "body": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I"
+      },
+      {
+        "kind": "item",
+        "heading": "ACE-Music-V1-Flash",
+        "subheading": "ACE-Music/ACE-Music-V1-Flash",
+        "meta": "Python · ★ 7,069",
+        "body": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder f"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] repos 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}
