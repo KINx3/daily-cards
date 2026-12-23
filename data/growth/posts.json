@@ -2170,5 +2170,20 @@
       "out/growth/2026-12-23/02.jpg",
       "out/growth/2026-12-23/03.jpg"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "slot": 1,
+    "type": "mindset",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "m-streak"
+    ],
+    "images": [
+      "out/growth/2026-12-24/01.jpg",
+      "out/growth/2026-12-24/02.jpg",
+      "out/growth/2026-12-24/03.jpg"
+    ]
   }
 ]
