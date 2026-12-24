@@ -1,0 +1,57 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2026-12-25",
+    "dateLabel": "2026.12.25",
+    "weekday": 5,
+    "type": "tools",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] tools 2026-12-25",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "TOOLS",
+        "heading": "써볼 만한\n개발 도구",
+        "subheading": "이번 주 3선",
+        "body": "이번 주 써볼 만한\n개발 도구를 골랐습니다."
+      },
+      {
+        "kind": "item",
+        "heading": "Claude Code",
+        "subheading": "터미널 AI 코딩 에이전트",
+        "body": "터미널에서 코드베이스를 읽고 고치고 테스트까지 돌리는 에이전트. 파일 편집·git·명령 실행을 직접 수행."
+      },
+      {
+        "kind": "item",
+        "heading": "Linear",
+        "subheading": "빠른 이슈 트래커",
+        "body": "지라의 안티테제. 키보드 중심, 밀리초 반응속도. 스타트업 이슈 관리의 사실상 표준이 된 툴."
+      },
+      {
+        "kind": "item",
+        "heading": "Warp",
+        "subheading": "현대적 터미널",
+        "body": "블록 단위 출력, 자동완성, AI 명령 제안이 내장된 터미널. 터미널이 IDE처럼 편해진다."
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] tools 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}
