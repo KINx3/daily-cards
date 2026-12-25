@@ -2640,5 +2640,24 @@
       "out/ani/2026-12-25/02.jpg",
       "out/ani/2026-12-25/03.jpg"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "slot": 1,
+    "type": "classic",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "m20464",
+      "m10087",
+      "m1535"
+    ],
+    "images": [
+      "out/ani/2026-12-26/01.jpg",
+      "out/ani/2026-12-26/02.jpg",
+      "out/ani/2026-12-26/03.jpg",
+      "out/ani/2026-12-26/04.jpg",
+      "out/ani/2026-12-26/05.jpg"
+    ]
   }
 ]
