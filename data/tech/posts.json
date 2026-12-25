@@ -2853,5 +2853,24 @@
       "out/tech/2026-12-25/04.jpg",
       "out/tech/2026-12-25/05.jpg"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "slot": 1,
+    "type": "repos",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "gh:anomalyco/blood",
+      "gh:azakhary/humanoit",
+      "gh:sai2fast/zword"
+    ],
+    "images": [
+      "out/tech/2026-12-26/01.jpg",
+      "out/tech/2026-12-26/02.jpg",
+      "out/tech/2026-12-26/03.jpg",
+      "out/tech/2026-12-26/04.jpg",
+      "out/tech/2026-12-26/05.jpg"
+    ]
   }
 ]

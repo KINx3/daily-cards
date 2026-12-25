@@ -1,0 +1,60 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2026-12-26",
+    "dateLabel": "2026.12.26",
+    "weekday": 6,
+    "type": "repos",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] repos 2026-12-26",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "GITHUB",
+        "heading": "이번 주\n주목할 리포",
+        "subheading": "스타 급상승 기준",
+        "body": "스타가 몰리는 새 리포들을\n한 장씩 살펴봅니다."
+      },
+      {
+        "kind": "item",
+        "heading": "blood",
+        "subheading": "anomalyco/blood",
+        "meta": "C · ★ 10,943",
+        "body": "A stupidly fast language for building anything."
+      },
+      {
+        "kind": "item",
+        "heading": "humanoit",
+        "subheading": "azakhary/humanoit",
+        "meta": "JavaScript · ★ 7,753",
+        "body": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
+      },
+      {
+        "kind": "item",
+        "heading": "zword",
+        "subheading": "sai2fast/zword",
+        "meta": "Rust · ★ 6,525",
+        "body": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] repos 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}
