@@ -1,0 +1,75 @@
+{
+  "topic": "ani",
+  "plan": {
+    "dateISO": "2026-12-27",
+    "dateLabel": "2026.12.27",
+    "weekday": 0,
+    "type": "schedule",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] schedule 2026-12-27",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "NEXT WEEK",
+        "heading": "다음 주\n방영 일정",
+        "subheading": "인기작 기준",
+        "body": "다음 주 방영작을\n요일별로 정리했습니다."
+      },
+      {
+        "kind": "schedule",
+        "heading": "월요일",
+        "subheading": "12. 28.",
+        "body": "Renegade Immortal 173화\nPSYREN 10화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "수요일",
+        "subheading": "12. 30.",
+        "body": "The Detective Is Already 13화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "목요일",
+        "subheading": "12. 31.",
+        "body": "The Reincarnated Elf Lef 1화\nMONOGATARI Series: OFF & 1화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "금요일",
+        "subheading": "1. 1.",
+        "body": "Devils' Crest 10화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "토요일",
+        "subheading": "1. 2.",
+        "body": "Shin Chan 1368화\nDoraemon (2005) 948화\nDetective Conan 1226화\nThe Seven Knights of the 13화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "일요일",
+        "subheading": "1. 3.",
+        "body": "Star Detective Precure! 48화\nThe Kept Man of the Prin 1화"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n애니 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] schedule 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "애니",
+      "애니추천",
+      "카드뉴스",
+      "애니메이션",
+      "애니뉴스",
+      "오늘의애니",
+      "만화",
+      "otaku"
+    ]
+  }
+}

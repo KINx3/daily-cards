@@ -2659,5 +2659,23 @@
       "out/ani/2026-12-26/04.jpg",
       "out/ani/2026-12-26/05.jpg"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "slot": 1,
+    "type": "schedule",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [],
+    "images": [
+      "out/ani/2026-12-27/01.jpg",
+      "out/ani/2026-12-27/02.jpg",
+      "out/ani/2026-12-27/03.jpg",
+      "out/ani/2026-12-27/04.jpg",
+      "out/ani/2026-12-27/05.jpg",
+      "out/ani/2026-12-27/06.jpg",
+      "out/ani/2026-12-27/07.jpg",
+      "out/ani/2026-12-27/08.jpg"
+    ]
   }
 ]
