@@ -1,0 +1,80 @@
+{
+  "topic": "ani",
+  "plan": {
+    "dateISO": "2026-12-28",
+    "dateLabel": "2026.12.28",
+    "weekday": 1,
+    "type": "trending",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] trending 2026-12-28",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "FIXTURE",
+        "heading": "주간 트렌딩\n카드뉴스 테스트",
+        "subheading": "2026.12.28 기준",
+        "body": "이번 카드에서 소개할\n작품들을 담았습니다.",
+        "imageKey": "m221678"
+      },
+      {
+        "kind": "item",
+        "badge": "1위",
+        "heading": "Ao no Hako Season 3",
+        "meta": "TV",
+        "body": "Romance · Slice of Life · Sports",
+        "imageKey": "m221678"
+      },
+      {
+        "kind": "item",
+        "badge": "2위",
+        "heading": "ONE PIECE",
+        "meta": "TV · Toei Animation · 평점 87",
+        "body": "Action · Adventure · Comedy · Drama",
+        "imageKey": "m21"
+      },
+      {
+        "kind": "item",
+        "badge": "3위",
+        "heading": "Firefly Wedding",
+        "meta": "TV · 12화 · david production · 평점 77",
+        "body": "Drama · Romance",
+        "imageKey": "m205909"
+      },
+      {
+        "kind": "item",
+        "badge": "4위",
+        "heading": "Spirit Circle",
+        "meta": "TV · 18화 · EOTA",
+        "body": "Action · Comedy · Romance · Sci-Fi",
+        "imageKey": "m219548"
+      },
+      {
+        "kind": "item",
+        "badge": "5위",
+        "heading": "Black Clover Final Season",
+        "meta": "TV",
+        "body": "Action · Fantasy",
+        "imageKey": "m221654"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n애니 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] trending 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "애니",
+      "애니추천",
+      "카드뉴스",
+      "애니메이션",
+      "애니뉴스",
+      "오늘의애니",
+      "만화",
+      "otaku"
+    ]
+  }
+}

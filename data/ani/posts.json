@@ -2677,5 +2677,28 @@
       "out/ani/2026-12-27/07.jpg",
       "out/ani/2026-12-27/08.jpg"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "slot": 1,
+    "type": "trending",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "m221678",
+      "m21",
+      "m205909",
+      "m219548",
+      "m221654"
+    ],
+    "images": [
+      "out/ani/2026-12-28/01.jpg",
+      "out/ani/2026-12-28/02.jpg",
+      "out/ani/2026-12-28/03.jpg",
+      "out/ani/2026-12-28/04.jpg",
+      "out/ani/2026-12-28/05.jpg",
+      "out/ani/2026-12-28/06.jpg",
+      "out/ani/2026-12-28/07.jpg"
+    ]
   }
 ]
