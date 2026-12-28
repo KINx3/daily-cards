@@ -1,0 +1,63 @@
+{
+  "topic": "growth",
+  "plan": {
+    "dateISO": "2026-12-29",
+    "dateLabel": "2026.12.29",
+    "weekday": 2,
+    "type": "book",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] book 2026-12-29",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "BOOK",
+        "heading": "몰입 FLOW",
+        "subheading": "미하이 칙센트미하이",
+        "body": "행복은 쾌락이 아니라 몰입에서 온다는 심리학 고전"
+      },
+      {
+        "kind": "item",
+        "heading": "몰입 FLOW",
+        "subheading": "미하이 칙센트미하이",
+        "body": "행복은 쾌락이 아니라 몰입에서 온다는 심리학 고전"
+      },
+      {
+        "kind": "news",
+        "badge": "핵심 1",
+        "heading": "몰입은 도전과 실력이 균형일 때 온다",
+        "body": "『몰입 FLOW』 — 행복은 쾌락이 아니라 몰입에서 온다는 심리학 고전"
+      },
+      {
+        "kind": "news",
+        "badge": "핵심 2",
+        "heading": "명확한 목표와 즉각적 피드백이 조건",
+        "body": "『몰입 FLOW』 — 행복은 쾌락이 아니라 몰입에서 온다는 심리학 고전"
+      },
+      {
+        "kind": "news",
+        "badge": "핵심 3",
+        "heading": "수동적 여가보다 능동적 활동이 더 즐겁다",
+        "body": "『몰입 FLOW』 — 행복은 쾌락이 아니라 몰입에서 온다는 심리학 고전"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n성장 카드 한 장",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] book 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "자기계발",
+      "동기부여",
+      "성장",
+      "습관",
+      "독서",
+      "책추천",
+      "마인드셋",
+      "갓생"
+    ]
+  }
+}

@@ -2218,5 +2218,23 @@
       "out/growth/2026-12-27/02.jpg",
       "out/growth/2026-12-27/03.jpg"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "slot": 1,
+    "type": "book",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "b-flow"
+    ],
+    "images": [
+      "out/growth/2026-12-29/01.jpg",
+      "out/growth/2026-12-29/02.jpg",
+      "out/growth/2026-12-29/03.jpg",
+      "out/growth/2026-12-29/04.jpg",
+      "out/growth/2026-12-29/05.jpg",
+      "out/growth/2026-12-29/06.jpg"
+    ]
   }
 ]
