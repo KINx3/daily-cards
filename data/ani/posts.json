@@ -2752,5 +2752,22 @@
       "out/ani/2026-12-30/06.jpg",
       "out/ani/2026-12-30/07.jpg"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "slot": 1,
+    "type": "quote",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "q-dn-l",
+      "m1535"
+    ],
+    "images": [
+      "out/ani/2026-12-31/01.jpg",
+      "out/ani/2026-12-31/02.jpg",
+      "out/ani/2026-12-31/03.jpg",
+      "out/ani/2026-12-31/04.jpg"
+    ]
   }
 ]
