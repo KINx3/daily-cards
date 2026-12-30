@@ -2937,5 +2937,20 @@
       "out/tech/2026-12-30/06.jpg",
       "out/tech/2026-12-30/07.jpg"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "slot": 1,
+    "type": "concept",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "c-hallucination"
+    ],
+    "images": [
+      "out/tech/2026-12-31/01.jpg",
+      "out/tech/2026-12-31/02.jpg",
+      "out/tech/2026-12-31/03.jpg"
+    ]
   }
 ]
