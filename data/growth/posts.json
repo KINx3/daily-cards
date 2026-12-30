@@ -2251,5 +2251,20 @@
       "out/growth/2026-12-30/02.jpg",
       "out/growth/2026-12-30/03.jpg"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "slot": 1,
+    "type": "mindset",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "m-stoic-control"
+    ],
+    "images": [
+      "out/growth/2026-12-31/01.jpg",
+      "out/growth/2026-12-31/02.jpg",
+      "out/growth/2026-12-31/03.jpg"
+    ]
   }
 ]
