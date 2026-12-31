@@ -1,0 +1,82 @@
+{
+  "topic": "ani",
+  "plan": {
+    "dateISO": "2027-01-01",
+    "dateLabel": "2027.01.01",
+    "weekday": 5,
+    "type": "seasonal",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] seasonal 2027-01-01",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "FIXTURE",
+        "heading": "이번 분기 신작\n카드뉴스 테스트",
+        "subheading": "2027.01.01 기준",
+        "body": "이번 카드에서 소개할\n작품들을 담았습니다.",
+        "imageKey": "m177704"
+      },
+      {
+        "kind": "item",
+        "heading": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon ",
+        "meta": "TV · A-1 Pictures",
+        "body": "Action · Comedy · Fantasy",
+        "imageKey": "m177704"
+      },
+      {
+        "kind": "item",
+        "heading": "The Guy She Was Interested In Wasn't a Guy At ",
+        "meta": "TV · 12화 · CloverWorks",
+        "body": "Music · Romance",
+        "imageKey": "m186822"
+      },
+      {
+        "kind": "item",
+        "heading": "Shangri-La Frontier Season 3",
+        "meta": "TV · C2C",
+        "body": "Action · Adventure · Comedy · Fantasy",
+        "imageKey": "m189323"
+      },
+      {
+        "kind": "item",
+        "heading": "SAKAMOTO DAYS Season 2",
+        "meta": "TV · TMS Entertainment",
+        "body": "Action · Comedy",
+        "imageKey": "m204363"
+      },
+      {
+        "kind": "item",
+        "heading": "The World's Finest Assassin Gets Reincarnated ",
+        "meta": "TV · SILVER LINK.",
+        "body": "Action · Adventure · Drama · Fantasy",
+        "imageKey": "m169579"
+      },
+      {
+        "kind": "item",
+        "heading": "THE ONE PIECE",
+        "meta": "ONA · 7화 · WIT STUDIO",
+        "body": "Adventure",
+        "imageKey": "m171630"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n애니 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] seasonal 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "애니",
+      "애니추천",
+      "카드뉴스",
+      "애니메이션",
+      "애니뉴스",
+      "오늘의애니",
+      "만화",
+      "otaku"
+    ]
+  }
+}
