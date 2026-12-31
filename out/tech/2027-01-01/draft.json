@@ -1,0 +1,57 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2027-01-01",
+    "dateLabel": "2027.01.01",
+    "weekday": 5,
+    "type": "tools",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] tools 2027-01-01",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "TOOLS",
+        "heading": "써볼 만한\n개발 도구",
+        "subheading": "이번 주 3선",
+        "body": "이번 주 써볼 만한\n개발 도구를 골랐습니다."
+      },
+      {
+        "kind": "item",
+        "heading": "ripgrep",
+        "subheading": "가장 빠른 코드 검색",
+        "body": "grep보다 수십 배 빠른 rg. gitignore를 존중하고 기본값이 현명하다. 코드베이스 탐색의 기본기."
+      },
+      {
+        "kind": "item",
+        "heading": "Zed",
+        "subheading": "초고속 에디터",
+        "body": "Rust로 만든 네이티브 에디터. 즉시 켜지고 대용량도 부드럽다. 협업 편집과 AI 기능 내장."
+      },
+      {
+        "kind": "item",
+        "heading": "tmux",
+        "subheading": "터미널 멀티플렉서",
+        "body": "세션을 유지한 채 분할·전환. SSH가 끊겨도 작업이 살아있다. 서버 작업의 필수 교양."
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] tools 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}

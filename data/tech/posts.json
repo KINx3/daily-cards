@@ -2952,5 +2952,24 @@
       "out/tech/2026-12-31/02.jpg",
       "out/tech/2026-12-31/03.jpg"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "slot": 1,
+    "type": "tools",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "t-ripgrep",
+      "t-zed",
+      "t-tmux"
+    ],
+    "images": [
+      "out/tech/2027-01-01/01.jpg",
+      "out/tech/2027-01-01/02.jpg",
+      "out/tech/2027-01-01/03.jpg",
+      "out/tech/2027-01-01/04.jpg",
+      "out/tech/2027-01-01/05.jpg"
+    ]
   }
 ]
