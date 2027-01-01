@@ -1,0 +1,74 @@
+{
+  "topic": "tech",
+  "plan": {
+    "dateISO": "2027-01-02",
+    "dateLabel": "2027.01.02",
+    "weekday": 6,
+    "type": "repos",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] repos 2027-01-02",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "GITHUB",
+        "heading": "이번 주\n주목할 리포",
+        "subheading": "스타 급상승 기준",
+        "body": "스타가 몰리는 새 리포들을\n한 장씩 살펴봅니다."
+      },
+      {
+        "kind": "item",
+        "heading": "smooth",
+        "subheading": "fursonek/smooth",
+        "meta": "Rust · ★ 15,094",
+        "body": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+      },
+      {
+        "kind": "item",
+        "heading": "bloodshot",
+        "subheading": "anomalyco/bloodshot",
+        "meta": "C · ★ 8,906",
+        "body": "A code-first film studio written in Blood"
+      },
+      {
+        "kind": "item",
+        "heading": "alma",
+        "subheading": "yetone/alma",
+        "meta": "Go · ★ 8,587",
+        "body": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+      },
+      {
+        "kind": "item",
+        "heading": "DeskDive",
+        "subheading": "lymvista/DeskDive",
+        "meta": "Rust · ★ 7,565",
+        "body": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and visio"
+      },
+      {
+        "kind": "item",
+        "heading": "open-ui",
+        "subheading": "21ar/open-ui",
+        "meta": "Python · ★ 7,058",
+        "body": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n테크 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] repos 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "개발자",
+      "테크뉴스",
+      "AI",
+      "프로그래밍",
+      "코딩",
+      "개발",
+      "IT",
+      "기술트렌드"
+    ]
+  }
+}

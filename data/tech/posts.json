@@ -2971,5 +2971,28 @@
       "out/tech/2027-01-01/04.jpg",
       "out/tech/2027-01-01/05.jpg"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "slot": 1,
+    "type": "repos",
+    "mode": "review",
+    "igMediaId": null,
+    "featured": [
+      "gh:fursonek/smooth",
+      "gh:anomalyco/bloodshot",
+      "gh:yetone/alma",
+      "gh:lymvista/DeskDive",
+      "gh:21ar/open-ui"
+    ],
+    "images": [
+      "out/tech/2027-01-02/01.jpg",
+      "out/tech/2027-01-02/02.jpg",
+      "out/tech/2027-01-02/03.jpg",
+      "out/tech/2027-01-02/04.jpg",
+      "out/tech/2027-01-02/05.jpg",
+      "out/tech/2027-01-02/06.jpg",
+      "out/tech/2027-01-02/07.jpg"
+    ]
   }
 ]
