@@ -1,0 +1,69 @@
+{
+  "topic": "ani",
+  "plan": {
+    "dateISO": "2027-01-03",
+    "dateLabel": "2027.01.03",
+    "weekday": 0,
+    "type": "schedule",
+    "mode": "review"
+  },
+  "mode": "review",
+  "draft": {
+    "title": "[fixture] schedule 2027-01-03",
+    "slides": [
+      {
+        "kind": "cover",
+        "badge": "NEXT WEEK",
+        "heading": "다음 주\n방영 일정",
+        "subheading": "인기작 기준",
+        "body": "다음 주 방영작을\n요일별로 정리했습니다."
+      },
+      {
+        "kind": "schedule",
+        "heading": "화요일",
+        "subheading": "1. 5.",
+        "body": "Nia Liston: The Merciles 13화\nMARRIAGETOXIN Season 2 1화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "수요일",
+        "subheading": "1. 6.",
+        "body": "Sekiro: No Defeat 1화\nMagic Knight Rayearth (2 11화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "목요일",
+        "subheading": "1. 7.",
+        "body": "The Reincarnated Elf Lef 2화\nSSS-Class Revival Hunter 1화\nThe Fledgling Demon Lord 2화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "금요일",
+        "subheading": "1. 8.",
+        "body": "Are You a Jirai Girl, Ch 1화\nDevils' Crest 11화\nSpirit Circle 8화\nThe Guy She Was Interest 1화"
+      },
+      {
+        "kind": "schedule",
+        "heading": "토요일",
+        "subheading": "1. 9.",
+        "body": "Now That We Draw 1화"
+      },
+      {
+        "kind": "outro",
+        "heading": "매일 저녁 6시,\n애니 소식을 카드로",
+        "body": "픽스처 모드로 생성된 테스트 초안입니다."
+      }
+    ],
+    "caption": "⚠️ writer 실패로 자동 생성된 픽스처 초안입니다. 검토 후 직접 수정하세요.\n\n[fixture] schedule 파이프라인 테스트 초안입니다.",
+    "hashtags": [
+      "애니",
+      "애니추천",
+      "카드뉴스",
+      "애니메이션",
+      "애니뉴스",
+      "오늘의애니",
+      "만화",
+      "otaku"
+    ]
+  }
+}
